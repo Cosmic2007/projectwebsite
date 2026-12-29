@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Solar Drift poster art">
+  <rect width="600" height="800" fill="#111111"/>
+  <rect x="42" y="42" width="516" height="716" fill="none" stroke="#f5f1e8" stroke-width="2" opacity="0.35"/>
+  <!-- Orbits -->
+  <g fill="none" stroke="#f5f1e8" stroke-opacity="0.28" stroke-width="2">
+    <ellipse cx="300" cy="400" rx="215" ry="96" transform="rotate(-18 300 400)"/>
+    <ellipse cx="300" cy="400" rx="255" ry="155" transform="rotate(24 300 400)"/>
+    <circle cx="300" cy="400" r="195"/>
+  </g>
+  <!-- Center planet -->
+  <circle cx="300" cy="400" r="126" fill="#f27a24"/>
+  <path d="M188 456 A126 126 0 0 0 412 456 Z" fill="#111111" opacity="0.18"/>
+  <!-- Ring front arc -->
+  <path d="M95 452 A215 96 -18 0 0 505 348" fill="none" stroke="#f4b41a" stroke-width="18" stroke-linecap="round"/>
+  <!-- Orbiting moons -->
+  <circle cx="152" cy="235" r="32" fill="#f5f1e8"/>
+  <circle cx="465" cy="545" r="46" fill="#f4b41a"/>
+  <circle cx="470" cy="180" r="12" fill="#f27a24"/>
+  <circle cx="145" cy="595" r="10" fill="#f4b41a"/>
+  <circle cx="315" cy="128" r="7" fill="#f5f1e8"/>
+  <circle cx="290" cy="672" r="8" fill="#f5f1e8"/>
+</svg>

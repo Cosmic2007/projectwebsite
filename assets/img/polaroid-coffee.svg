@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Sunday roast polaroid illustration">
+  <rect width="400" height="400" fill="#e8ddd0"/>
+  <circle cx="200" cy="215" r="128" fill="#fcfaf4"/>
+  <circle cx="200" cy="215" r="106" fill="#3a261a"/>
+  <circle cx="200" cy="215" r="88" fill="#6d4730"/>
+  <path d="M168 185 C185 155, 225 155, 232 195 C238 230, 178 265, 168 230 C160 205, 196 205, 200 220" fill="none" stroke="#f5e6d2" stroke-width="10" stroke-linecap="round"/>
+  <rect x="292" y="198" width="44" height="34" rx="14" fill="#fcfaf4"/>
+  <circle cx="72" cy="82" r="24" fill="#f4b41a"/>
+</svg>

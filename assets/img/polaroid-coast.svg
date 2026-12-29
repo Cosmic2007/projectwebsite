@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Weekend coast polaroid illustration">
+  <rect width="400" height="400" fill="#fce4b8"/>
+  <circle cx="290" cy="128" r="56" fill="#f4b41a"/>
+  <path d="M0 245 Q110 218 220 245 T400 240 L400 400 L0 400 Z" fill="#2c5f78"/>
+  <path d="M0 285 Q120 262 240 288 T400 278 L400 400 L0 400 Z" fill="#1b4358"/>
+  <path d="M0 330 Q140 308 260 338 L400 325 L400 400 L0 400 Z" fill="#f27a24" opacity="0.85"/>
+  <path d="M0 358 Q160 342 400 362 L400 400 L0 400 Z" fill="#f5e6c8"/>
+</svg>

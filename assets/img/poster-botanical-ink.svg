@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Wild Leaf Study botanical poster art">
+  <rect width="600" height="800" fill="#f5f1e8"/>
+  <rect x="44" y="44" width="512" height="712" fill="#efe6d5"/>
+  <!-- Ochre organic backdrop blocks -->
+  <circle cx="400" cy="240" r="145" fill="#f4b41a" opacity="0.82"/>
+  <path d="M44 490 Q240 430 330 620 L330 756 L44 756 Z" fill="#f27a24" opacity="0.85"/>
+  <circle cx="155" cy="220" r="54" fill="#111111" opacity="0.09"/>
+  <!-- Ink botanical stem & leaves -->
+  <path d="M310 740 C300 590, 270 430, 325 140" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#111111">
+    <path d="M314 210 C220 180, 165 130, 175 95 C235 110, 285 155, 314 210 Z"/>
+    <path d="M308 265 C395 220, 455 170, 465 130 C395 145, 345 195, 308 265 Z"/>
+    <path d="M300 355 C195 335, 118 280, 110 230 C190 245, 260 285, 300 355 Z"/>
+    <path d="M294 415 C395 385, 470 330, 495 275 C405 290, 340 340, 294 415 Z"/>
+    <path d="M294 510 C190 495, 120 445, 115 390 C195 400, 260 445, 294 510 Z"/>
+    <path d="M298 565 C400 535, 465 480, 485 430 C400 440, 340 490, 298 565 Z"/>
+    <path d="M325 140 C315 95, 335 72, 355 68 C365 95, 350 120, 325 140 Z"/>
+  </g>
+</svg>

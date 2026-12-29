@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Golden hour rooftop polaroid illustration">
+  <rect width="400" height="400" fill="#f27a24"/>
+  <rect y="0" width="400" height="230" fill="#f4b41a"/>
+  <circle cx="200" cy="220" r="95" fill="#fff2cc"/>
+  <!-- Rooftop skyline -->
+  <path d="M0 245h62v-35h44v55h58v-25h50v42h64v-52h52v35h70v135H0Z" fill="#1d1a18"/>
+  <!-- Warm glowing windows -->
+  <g fill="#f4b41a" opacity="0.85">
+    <rect x="18" y="275" width="12" height="16"/><rect x="38" y="275" width="12" height="16"/>
+    <rect x="118" y="295" width="14" height="16"/><rect x="282" y="265" width="14" height="16"/>
+    <rect x="348" y="285" width="12" height="16"/><rect x="370" y="285" width="12" height="16"/>
+  </g>
+</svg>

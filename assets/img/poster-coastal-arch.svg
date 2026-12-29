@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Sunlit Archway poster art">
+  <rect width="600" height="800" fill="#e8dfd0"/>
+  <rect x="44" y="44" width="512" height="712" fill="#f27a24"/>
+  <!-- Arch opening -->
+  <path d="M126 756 L126 350 A174 174 0 0 1 474 350 L474 756 Z" fill="#1c3547"/>
+  <!-- Sun inside arch -->
+  <circle cx="300" cy="350" r="96" fill="#f4b41a"/>
+  <!-- Sea horizon -->
+  <rect x="126" y="470" width="348" height="286" fill="#f5f1e8"/>
+  <path d="M126 520 Q220 490 300 520 T474 520 L474 756 L126 756 Z" fill="#2c5364"/>
+  <!-- Sunlight path -->
+  <polygon points="260,520 340,520 390,756 210,756" fill="#f4b41a" opacity="0.88"/>
+  <!-- Minimal architectural shadow -->
+  <path d="M126 350 A174 174 0 0 1 300 176 L300 220 A130 130 0 0 0 170 350 L170 756 L126 756 Z" fill="#111111" opacity="0.22"/>
+  <!-- Steps -->
+  <rect x="96" y="692" width="408" height="64" fill="#f5f1e8"/>
+  <rect x="96" y="716" width="408" height="14" fill="#111111"/>
+  <rect x="96" y="742" width="408" height="14" fill="#d9d0bf"/>
+</svg>

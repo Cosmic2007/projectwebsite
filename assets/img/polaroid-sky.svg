@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Dusk clouds polaroid illustration">
+  <rect width="400" height="400" fill="#233247"/>
+  <rect y="200" width="400" height="200" fill="#e67e3e" opacity="0.72"/>
+  <circle cx="115" cy="95" r="24" fill="#fcf5df"/>
+  <path d="M25 225 Q90 175 160 210 Q235 165 305 215 Q355 190 400 220 L400 315 L0 315 Z" fill="#f7c873" opacity="0.88"/>
+  <path d="M0 295 Q100 250 200 288 Q310 245 400 285 L400 400 L0 400 Z" fill="#171e2b"/>
+</svg>

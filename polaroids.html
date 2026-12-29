@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polaroids — WallStackCo</title>
+  <meta name="description" content="Turn your camera roll into classic mini white-bordered polaroid stacks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="assets/img/logo-mascot.jpg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="WallStackCo home">
+        <img src="assets/img/logo-mascot.jpg" alt="" width="40" height="40">
+        <span class="brand-wordmark"><span>Wall</span><span class="brand-mid">Stack</span><span>Co</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="shop.html">Shop</a>
+        <a class="nav-link" href="custom.html">Custom</a>
+        <a class="nav-link is-active" href="polaroids.html" aria-current="page">Polaroids</a>
+        <a class="nav-link" href="wall-ideas.html">Wall Ideas</a>
+        <a class="nav-link" href="about.html">About</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="bag-btn" id="cart-target" aria-label="Open your order, 0 items">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/>
+          </svg>
+          <span class="bag-btn-label">Your order</span>
+          <span class="bag-badge" hidden>0</span>
+        </button>
+        <button type="button" class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="custom.html">Custom</a></li>
+        <li><a class="is-active" href="polaroids.html">Polaroids</a></li>
+        <li><a href="wall-ideas.html">Wall Ideas</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero grain bg-cream">
+      <div class="container">
+        <span class="sticker">&#10022; Mini prints</span>
+        <h1>Keep the memories small.</h1>
+        <p>Build a custom stack of matte white-bordered polaroids. Great for string lights, mirrors, desk grids, and gifting.</p>
+      </div>
+    </section>
+
+    <section class="band bg-paper" style="border-bottom: 0; padding-bottom: 72px;">
+      <div class="container split-grid" style="align-items: start;">
+        <div class="polaroid-cluster" style="min-height: 360px;">
+          <div class="polaroid-tile" style="left: 2%; top: 4%; transform: rotate(-9deg);"><img src="assets/img/polaroid-coast.svg" alt="Weekend coast preview"></div>
+          <div class="polaroid-tile" style="left: 31%; top: 0%; transform: rotate(5deg);"><img src="assets/img/polaroid-coffee.svg" alt="Sunday roast preview"></div>
+          <div class="polaroid-tile" style="left: 60%; top: 7%; transform: rotate(10deg);"><img src="assets/img/polaroid-friends.svg" alt="Golden hour preview"></div>
+          <div class="polaroid-tile" style="left: 11%; top: 44%; transform: rotate(6deg);"><img src="assets/img/polaroid-sky.svg" alt="Dusk sky preview"></div>
+          <div class="polaroid-tile" style="left: 41%; top: 42%; transform: rotate(-5deg);"><img src="assets/img/polaroid-flowers.svg" alt="Market flowers preview"></div>
+          <div class="polaroid-tile" style="left: 66%; top: 40%; transform: rotate(8deg);"><img src="assets/img/polaroid-park.svg" alt="Park picnic preview"></div>
+        </div>
+
+        <div class="form-card">
+          <h2 style="font-size: 26px;">Build your stack</h2>
+          <span class="option-label">Pack size (demo pricing)</span>
+          <div class="size-pills" id="pack-pills">
+            <button type="button" class="size-pill" data-pack="12" data-price="149">12 prints &middot; $15</button>
+            <button type="button" class="size-pill is-active" data-pack="24" data-price="249">24 prints &middot; $25</button>
+            <button type="button" class="size-pill" data-pack="36" data-price="329">36 prints &middot; $33</button>
+            <button type="button" class="size-pill" data-pack="50" data-price="429">50 prints &middot; $43</button>
+          </div>
+
+          <span class="option-label">Border style</span>
+          <div class="size-pills" id="border-pills">
+            <button type="button" class="size-pill is-active" data-border="Classic White">Classic White</button>
+            <button type="button" class="size-pill" data-border="Warm Cream">Warm Cream</button>
+            <button type="button" class="size-pill" data-border="Caption Space">Caption Space</button>
+          </div>
+
+          <label class="option-label" for="pol-files">Upload sample photos (local preview only)</label>
+          <label class="upload-zone" for="pol-files">
+            <strong style="font-size: 13px; text-transform: uppercase; letter-spacing: 0.1em;">Choose photos from device</strong>
+            <span class="text-muted" style="font-size: 12px;">Previewed directly in browser &middot; Nothing uploaded</span>
+            <input id="pol-files" type="file" accept="image/*" multiple class="sr-only">
+          </label>
+          <div class="upload-thumbs" id="pol-thumbs"></div>
+
+          <label class="option-label" for="pol-note">Optional caption or note</label>
+          <input class="field-input" id="pol-note" type="text" placeholder="e.g. Date stamps on bottom margin">
+
+          <div style="margin-top: 22px;">
+            <button type="button" class="btn btn-yellow btn-lg btn-full" id="add-polaroid-btn">Add 24 polaroids to order &mdash; $25</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="footer-logo-img" src="assets/img/logo-mascot.jpg" alt="WallStackCo sticker logo" width="92" height="92" loading="lazy">
+        <div class="footer-wordmark">Wall<span class="brand-mid">Stack</span>Co</div>
+        <p class="footer-desc">Custom posters, polaroids, and wall decor demo storefront. Placeholder content and original vector artwork.</p>
+      </div>
+      <nav class="footer-col" aria-label="Shop">
+        <h2>Shop</h2>
+        <ul>
+          <li><a href="shop.html">Posters</a></li>
+          <li><a href="polaroids.html">Polaroids</a></li>
+          <li><a href="custom.html">Custom</a></li>
+          <li><a href="shop.html?cat=bundles">Split Posters</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Help">
+        <h2>Help</h2>
+        <ul>
+          <li><a href="help/shipping.html">Shipping</a></li>
+          <li><a href="help/faq.html">FAQ</a></li>
+          <li><a href="help/contact.html">Contact</a></li>
+          <li><a href="help/track-order.html">Track Order</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      Made with <span class="text-yellow">&#10022;</span> for people who like their walls a little more personal. &copy; 2025 WallStackCo (placeholder brand).
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    (() => {
+      let pack = "24";
+      let price = 249;
+      let border = "Classic White";
+      let fileCount = 0;
+
+      const btn = document.getElementById("add-polaroid-btn");
+      const updateBtn = () => {
+        btn.textContent = `Add ${pack} polaroids to order — ${window.WallStack.fmtPrice(price)}`;
+      };
+
+      document.querySelectorAll("#pack-pills .size-pill").forEach((el) =>
+        el.addEventListener("click", () => {
+          document.querySelectorAll("#pack-pills .size-pill").forEach((b) => b.classList.remove("is-active"));
+          el.classList.add("is-active");
+          pack = el.getAttribute("data-pack");
+          price = Number(el.getAttribute("data-price"));
+          updateBtn();
+        })
+      );
+
+      document.querySelectorAll("#border-pills .size-pill").forEach((el) =>
+        el.addEventListener("click", () => {
+          document.querySelectorAll("#border-pills .size-pill").forEach((b) => b.classList.remove("is-active"));
+          el.classList.add("is-active");
+          border = el.getAttribute("data-border");
+        })
+      );
+
+      document.getElementById("pol-files").addEventListener("change", (e) => {
+        const thumbs = document.getElementById("pol-thumbs");
+        thumbs.innerHTML = "";
+        const files = Array.from(e.target.files || []).slice(0, 8);
+        fileCount = files.length;
+        files.forEach((f) => {
+          const img = document.createElement("img");
+          img.className = "upload-thumb";
+          img.src = URL.createObjectURL(f);
+          img.alt = f.name;
+          thumbs.appendChild(img);
+        });
+      });
+
+      btn.addEventListener("click", () => {
+        const note = document.getElementById("pol-note").value.trim();
+        window.WallStack.addToCart({
+          slug: `polaroid-stack-${pack}`,
+          title: `Polaroid Stack (${pack})`,
+          image: "assets/img/polaroid-coast.svg",
+          size: `${pack} × 3×4 in`,
+          qty: 1,
+          unitPrice: price,
+          note: `${border}${fileCount ? ` · ${fileCount} photo(s)` : ""}${note ? ` · ${note}` : ""}`,
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

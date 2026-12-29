@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WallStackCo — Custom Posters &amp; Polaroids</title>
+  <meta name="description"
+    content="Shop custom posters, polaroids, and wall decor made for your space. Placeholder storefront inspired by neo-brutalist print shops.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="assets/img/logo-mascot.jpg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="WallStackCo home">
+        <img src="assets/img/logo-mascot.jpg" alt="" width="40" height="40">
+        <span class="brand-wordmark"><span>Wall</span><span class="brand-mid">Stack</span><span>Co</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main">
+        <a class="nav-link is-active" href="index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="shop.html">Shop</a>
+        <a class="nav-link" href="custom.html">Custom</a>
+        <a class="nav-link" href="polaroids.html">Polaroids</a>
+        <a class="nav-link" href="wall-ideas.html">Wall Ideas</a>
+        <a class="nav-link" href="about.html">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="bag-btn" id="cart-target" aria-label="Open your order, 0 items">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 10a4 4 0 0 1-8 0" />
+            <path d="M3.103 6.034h17.794" />
+            <path
+              d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z" />
+          </svg>
+          <span class="bag-btn-label">Your order</span>
+          <span class="bag-badge" hidden>0</span>
+        </button>
+
+        <button type="button" class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false"
+          aria-controls="mobile-nav">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16" />
+            <path d="M4 12h16" />
+            <path d="M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+      <ul>
+        <li><a class="is-active" href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="custom.html">Custom</a></li>
+        <li><a href="polaroids.html">Polaroids</a></li>
+        <li><a href="wall-ideas.html">Wall Ideas</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero with Tilted 3-Column Scrolling Poster Wall -->
+    <section class="hero grain">
+      <div class="container hero-grid">
+        <div>
+          <span class="sticker sticker-tilt">&#10022; Made for your wall</span>
+          <h1 class="hero-title">
+            Your wall.<br>
+            <span class="hero-underline-wrap">Your vibe.<span class="hero-underline" aria-hidden="true"></span></span>
+          </h1>
+          <p class="hero-copy">Custom posters, polaroids &amp; little pieces of you &mdash; made to belong on your wall.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-ink btn-lg" href="shop.html">Shop posters</a>
+            <a class="btn btn-yellow btn-lg" href="custom.html">Customize</a>
+            <a class="btn btn-outline btn-lg" href="polaroids.html">Shop polaroids</a>
+          </div>
+          <p class="hero-meta">300 GSM matte &middot; <mark class="highlight-yellow">Free shipping on demo orders</mark>
+            &middot; A6 &rarr; A3</p>
+        </div>
+
+        <div class="hero-wall-wrap">
+          <div class="hero-wall-frame">
+            <div class="hero-wall-tilt" id="hero-wall-columns" aria-label="Scrolling poster gallery preview"></div>
+          </div>
+          <p class="wall-caption">Tap to make it yours</p>
+        </div>
+      </div>
+
+      <!-- Ticker Marquee -->
+      <div class="ticker" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="ticker-group">
+            <span>Custom posters</span><span class="text-yellow">&#10022;</span>
+            <span>Polaroid stacks</span><span class="text-yellow">&#10022;</span>
+            <span>Split posters</span><span class="text-yellow">&#10022;</span>
+            <span>300 GSM matte</span><span class="text-yellow">&#10022;</span>
+            <span>Free shipping placeholder</span><span class="text-yellow">&#10022;</span>
+            <span>Made to order</span><span class="text-yellow">&#10022;</span>
+          </span>
+          <span class="ticker-group">
+            <span>Custom posters</span><span class="text-yellow">&#10022;</span>
+            <span>Polaroid stacks</span><span class="text-yellow">&#10022;</span>
+            <span>Split posters</span><span class="text-yellow">&#10022;</span>
+            <span>300 GSM matte</span><span class="text-yellow">&#10022;</span>
+            <span>Free shipping placeholder</span><span class="text-yellow">&#10022;</span>
+            <span>Made to order</span><span class="text-yellow">&#10022;</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Fresh off the press -->
+    <section class="band bg-cream">
+      <div class="container">
+        <div class="section-row-head">
+          <h2 class="section-title">Fresh off the press</h2>
+          <a class="btn btn-outline" href="shop.html">See all prints</a>
+        </div>
+        <div class="product-grid" id="fresh-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. Not just prints. -->
+    <section class="band grain bg-cream">
+      <div class="container split-grid">
+        <div>
+          <h2 class="section-title-xl">Not just prints.</h2>
+          <div class="manifesto-lines">
+            <p>Your favourite photo.</p>
+            <p>Your current obsession.</p>
+            <p>That one album you keep on repeat.</p>
+            <p>Your dream coupe.</p>
+            <p>Your saved inspiration board.</p>
+            <p style="padding-top: 12px; font-weight: 700;">We turn it into something you can put on your <span
+                class="highlight-yellow">wall</span>.</p>
+          </div>
+        </div>
+
+        <div class="fan-stage" aria-label="Fanned poster trio">
+          <img class="fan-card fan-card-1" src="assets/img/poster-retro-coupe.svg" alt="Midnight Coupe 84 poster"
+            loading="lazy">
+          <img class="fan-card fan-card-2" src="assets/img/poster-sunset-peaks.jpg" alt="Sunset Peaks poster"
+            loading="lazy">
+          <img class="fan-card fan-card-3" src="assets/img/poster-vinyl-wave.svg" alt="Analog Waves poster"
+            loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Currently obsessed with. (Angled Marquee) -->
+    <section class="band grain bg-cream" style="overflow: hidden;">
+      <div class="container">
+        <div class="section-row-head">
+          <h2 class="section-title-xl">Currently obsessed <span class="highlight-orange">with.</span></h2>
+          <a class="btn btn-outline" href="shop.html">See all posters</a>
+        </div>
+      </div>
+      <div class="obsessed-marquee">
+        <div class="marquee-track marquee-slow" id="obsessed-track"></div>
+      </div>
+      <p class="wall-caption">Hover to pause &middot; Tap to make it yours</p>
+    </section>
+
+    <!-- 5. How It Works (3-Step Collage) -->
+    <section class="band grain bg-cream">
+      <div class="container steps-grid">
+        <div>
+          <span class="sticker wiggle">&#10022; The fun part</span>
+          <h2 class="section-title" style="margin-top: 16px;">You bring the vibe.<br>We'll make the poster.</h2>
+          <ol class="steps-list">
+            <li class="step-row">
+              <span class="step-num">01</span>
+              <div>
+                <h3>Send your idea</h3>
+                <p>Upload a photo, reference, inspiration board, or simply describe your wall vibe.</p>
+              </div>
+            </li>
+            <li class="step-row">
+              <span class="step-num">02</span>
+              <div>
+                <h3>We design</h3>
+                <p>We turn your concept into a crisp print-ready composition and share a proof first.</p>
+              </div>
+            </li>
+            <li class="step-row">
+              <span class="step-num">03</span>
+              <div>
+                <h3>We print it</h3>
+                <p>Printed on heavy 300 GSM matte stock and packed flat so corners stay sharp.</p>
+              </div>
+            </li>
+          </ol>
+          <div style="margin-top: 24px;">
+            <a class="btn btn-ink btn-lg" href="custom.html">Create your poster</a>
+          </div>
+        </div>
+
+        <div class="collage-stage">
+          <img class="collage-bg-card" style="left: 2%; top: 6%; width: 38%; transform: rotate(-11deg);"
+            src="assets/img/poster-coastal-arch.svg" alt="" aria-hidden="true" loading="lazy">
+          <img class="collage-bg-card" style="left: 28%; top: 0%; width: 34%; transform: rotate(8deg);"
+            src="assets/img/poster-botanical-ink.svg" alt="" aria-hidden="true" loading="lazy">
+          <img class="collage-bg-card" style="right: 2%; top: 10%; width: 30%; transform: rotate(-6deg);"
+            src="assets/img/poster-neon-rain.svg" alt="" aria-hidden="true" loading="lazy">
+          <img class="collage-bg-card" style="left: 8%; top: 32%; width: 28%; transform: rotate(12deg);"
+            src="assets/img/poster-espresso.svg" alt="" aria-hidden="true" loading="lazy">
+          <figure class="collage-hero-fig">
+            <img src="assets/img/poster-sunset-peaks.jpg" alt="Finished custom Sunset Peaks poster" loading="lazy">
+            <figcaption>Your poster &middot; print ready</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Keep the memories small. (Polaroids) -->
+    <section class="band grain bg-paper">
+      <div class="container split-grid">
+        <div class="polaroid-cluster" aria-label="Scattered polaroid print preview">
+          <div class="polaroid-tile" style="left: 2%; top: 4%; transform: rotate(-9deg);"><img
+              src="assets/img/polaroid-coast.svg" alt="Weekend coast polaroid" loading="lazy"></div>
+          <div class="polaroid-tile" style="left: 31%; top: 0%; transform: rotate(5deg);"><img
+              src="assets/img/polaroid-coffee.svg" alt="Sunday roast polaroid" loading="lazy"></div>
+          <div class="polaroid-tile" style="left: 60%; top: 7%; transform: rotate(10deg);"><img
+              src="assets/img/polaroid-friends.svg" alt="Golden hour rooftop polaroid" loading="lazy"></div>
+          <div class="polaroid-tile" style="left: 11%; top: 42%; transform: rotate(6deg);"><img
+              src="assets/img/polaroid-sky.svg" alt="Dusk sky polaroid" loading="lazy"></div>
+          <div class="polaroid-tile" style="left: 41%; top: 40%; transform: rotate(-5deg);"><img
+              src="assets/img/polaroid-flowers.svg" alt="Fresh flowers polaroid" loading="lazy"></div>
+          <div class="polaroid-tile" style="left: 66%; top: 38%; transform: rotate(8deg);"><img
+              src="assets/img/polaroid-park.svg" alt="Park picnic polaroid" loading="lazy"></div>
+        </div>
+
+        <div>
+          <h2 class="section-title">Keep the memories small.</h2>
+          <p class="hero-copy" style="margin-top: 16px;">Turn your camera roll into a stack. Mini prints with a classic
+            white border, packed flat and ready for tape, string, or your mirror frame.</p>
+          <div style="margin-top: 24px;">
+            <a class="btn btn-yellow btn-lg" href="polaroids.html">Make my polaroids</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Before / After Interactive Slider -->
+    <section class="band bg-ink">
+      <div class="container">
+        <div class="section-row-head">
+          <h2 class="section-title">Boring wall.<br><span class="text-yellow">Your wall.</span></h2>
+          <p style="max-width: 280px; font-size: 14px; opacity: 0.78;">Drag the handle. Same desk, same sunlight &mdash;
+            one print order between them.</p>
+        </div>
+
+        <div class="compare-wrap" id="compare-wrap" style="--pos: 48%;">
+          <img class="compare-img" src="assets/img/wall-before.jpg"
+            alt="Blank study wall above a wooden desk before adding posters" loading="lazy">
+          <div class="compare-after-mask">
+            <img class="compare-img" src="assets/img/wall-after.jpg"
+              alt="Decorated gallery wall with matte art posters and mini polaroids" loading="lazy">
+          </div>
+          <span class="compare-label compare-label-after">Your wall</span>
+          <span class="compare-label compare-label-before">Blank wall</span>
+          <div class="compare-divider" aria-hidden="true"></div>
+          <div class="compare-handle" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6" transform="translate(-4 0)" />
+              <polyline points="9 18 15 12 9 6" transform="translate(4 0)" />
+            </svg>
+          </div>
+          <input class="compare-range" id="compare-range" type="range" min="5" max="95" value="48"
+            aria-label="Compare blank wall and decorated wall">
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Real walls. Real people. -->
+    <section class="band bg-paper">
+      <div class="container">
+        <h2 class="section-title" style="text-align: center;">Real walls. Real people.</h2>
+        <div class="reviews-row" id="reviews-row"></div>
+      </div>
+    </section>
+
+    <!-- 9. Why order directly? -->
+    <section class="band bg-paper">
+      <div class="container">
+        <h2 class="section-title" style="text-align: center;">Why order directly?</h2>
+        <div class="perks-grid">
+          <div class="perk-card">
+            <span class="perk-emoji" aria-hidden="true">&#128172;</span>
+            <h3>Real person</h3>
+            <p>Someone on the team reviews your request, not a generic bot.</p>
+          </div>
+          <div class="perk-card">
+            <span class="perk-emoji" aria-hidden="true">&#127912;</span>
+            <h3>Design check</h3>
+            <p>Confirm crops, margins, and alignment before anything prints.</p>
+          </div>
+          <div class="perk-card">
+            <span class="perk-emoji" aria-hidden="true">&#128248;</span>
+            <h3>Send photos</h3>
+            <p>Attach snapshots, references, or screenshots directly with your order.</p>
+          </div>
+          <div class="perk-card">
+            <span class="perk-emoji" aria-hidden="true">&#128230;</span>
+            <h3>Live updates</h3>
+            <p>Clear progress updates from proof approval to flat-pack dispatch.</p>
+          </div>
+        </div>
+        <p class="wall-caption" style="margin-top: 22px;">Placeholder brand workflow &mdash; customize your fulfillment
+          link anytime.</p>
+      </div>
+    </section>
+
+    <!-- 10. Yellow CTA Banner -->
+    <section class="cta-banner grain">
+      <div class="container">
+        <h2>Your wall is waiting.</h2>
+        <p class="cta-banner-sub">Make it yours.</p>
+        <div class="cta-banner-actions">
+          <a class="btn btn-ink btn-lg" href="shop.html">Shop posters</a>
+          <a class="btn btn-outline-cream btn-lg" href="custom.html">Create custom</a>
+          <a class="btn btn-outline-cream btn-lg" href="help/contact.html">Contact studio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="footer-logo-img" src="assets/img/logo-mascot.jpg" alt="WallStackCo sticker logo" width="92"
+          height="92" loading="lazy">
+        <div class="footer-wordmark">Wall<span class="brand-mid">Stack</span>Co</div>
+        <p class="footer-desc">Custom posters, polaroids, and wall decor demo storefront. Placeholder content and
+          original vector artwork.</p>
+      </div>
+      <nav class="footer-col" aria-label="Shop">
+        <h2>Shop</h2>
+        <ul>
+          <li><a href="shop.html">Posters</a></li>
+          <li><a href="polaroids.html">Polaroids</a></li>
+          <li><a href="custom.html">Custom</a></li>
+          <li><a href="shop.html?cat=bundles">Split Posters</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Help">
+        <h2>Help</h2>
+        <ul>
+          <li><a href="help/shipping.html">Shipping</a></li>
+          <li><a href="help/faq.html">FAQ</a></li>
+          <li><a href="help/contact.html">Contact</a></li>
+          <li><a href="help/track-order.html">Track Order</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      Made with <span class="text-yellow">&#10022;</span> for people who like their walls a little more personal. &copy;
+      2025 WallStackCo (placeholder brand).
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    (() => {
+      const { products, reviews } = window.WALLSTACK_DATA;
+      const posters = products.filter((p) => p.category === "posters");
+
+      // Hero 3-column infinite poster wall
+      const heroWrap = document.getElementById("hero-wall-columns");
+      if (heroWrap) {
+        const cols = [0, 1, 2].map((i) => posters.filter((_, idx) => idx % 3 === i));
+        heroWrap.innerHTML = cols
+          .map((col, i) => {
+            const doubled = [...col, ...col, ...col, ...col];
+            const cards = doubled
+              .map(
+                (p, idx) =>
+                  `<a class="hero-poster-card" href="product.html?slug=${encodeURIComponent(p.slug)}" ${idx >= col.length * 2 ? 'tabindex="-1" aria-hidden="true"' : `aria-label="${p.title}"`}><img src="${p.image}" alt="${p.title}" width="300" height="400"></a>`
+              )
+              .join("");
+            return `<div class="hero-col-track"><div class="hero-col ${i % 2 ? "hero-col-down" : ""}">${cards}</div></div>`;
+          })
+          .join("");
+      }
+
+      // Fresh off the press (4 cards)
+      const freshGrid = document.getElementById("fresh-grid");
+      if (freshGrid) {
+        freshGrid.innerHTML = posters.slice(0, 4).map((p) => window.renderProductCard(p, false)).join("");
+      }
+
+      // Currently obsessed marquee
+      const obsTrack = document.getElementById("obsessed-track");
+      if (obsTrack) {
+        const doubled = [...posters, ...posters];
+        obsTrack.innerHTML = doubled
+          .map(
+            (p) =>
+              `<a class="obsessed-item" href="product.html?slug=${encodeURIComponent(p.slug)}"><img src="${p.image}" alt="${p.title}" loading="lazy" width="300" height="400"><p>${p.title}</p></a>`
+          )
+          .join("");
+      }
+
+      // Reviews row
+      const reviewsRow = document.getElementById("reviews-row");
+      if (reviewsRow) {
+        reviewsRow.innerHTML = reviews
+          .map(
+            (r) =>
+              `<figure class="review-card"><img src="${r.image}" alt="Customer wall preview by ${r.handle}" loading="lazy" width="400" height="400"><figcaption><p>${r.text}</p><p class="review-handle">${r.handle}</p></figcaption></figure>`
+          )
+          .join("");
+      }
+    })();
+  </script>
+</body>
+
+</html>

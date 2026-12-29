@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Analog Waves vinyl poster art">
+  <rect width="600" height="800" fill="#f5f1e8"/>
+  <rect x="40" y="40" width="520" height="720" fill="#e8e1d3"/>
+  <!-- Soundwave ribbons -->
+  <path d="M40 540 C160 440, 260 640, 420 500 C490 440, 530 480, 560 460 L560 760 L40 760 Z" fill="#f27a24"/>
+  <path d="M40 610 C180 510, 290 700, 440 565 C500 510, 530 560, 560 540 L560 760 L40 760 Z" fill="#f4b41a"/>
+  <path d="M40 685 C190 610, 310 740, 460 635 C515 595, 535 645, 560 630 L560 760 L40 760 Z" fill="#111111"/>
+  <!-- Vinyl record -->
+  <circle cx="300" cy="310" r="205" fill="#111111"/>
+  <circle cx="300" cy="310" r="185" fill="none" stroke="#2c2c2c" stroke-width="2"/>
+  <circle cx="300" cy="310" r="165" fill="none" stroke="#303030" stroke-width="1.5"/>
+  <circle cx="300" cy="310" r="145" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+  <circle cx="300" cy="310" r="125" fill="none" stroke="#323232" stroke-width="1.5"/>
+  <circle cx="300" cy="310" r="105" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+  <!-- Record sheen -->
+  <path d="M165 180 L255 270" stroke="#f5f1e8" stroke-opacity="0.14" stroke-width="28" stroke-linecap="round"/>
+  <path d="M345 350 L435 440" stroke="#f5f1e8" stroke-opacity="0.12" stroke-width="24" stroke-linecap="round"/>
+  <!-- Label -->
+  <circle cx="300" cy="310" r="76" fill="#f4b41a"/>
+  <path d="M224 310 A76 76 0 0 1 376 310 Z" fill="#f27a24"/>
+  <circle cx="300" cy="310" r="14" fill="#f5f1e8" stroke="#111111" stroke-width="3"/>
+  <!-- Accent geometric sparks -->
+  <circle cx="115" cy="115" r="22" fill="#f27a24"/>
+  <circle cx="485" cy="135" r="14" fill="#f4b41a"/>
+  <rect x="468" y="420" width="52" height="52" rx="26" fill="#111111"/>
+</svg>

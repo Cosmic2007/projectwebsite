@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Market flowers polaroid illustration">
+  <rect width="400" height="400" fill="#f3e8d6"/>
+  <path d="M200 360 L155 215" stroke="#2f5233" stroke-width="10" stroke-linecap="round"/>
+  <path d="M200 360 L205 165" stroke="#2f5233" stroke-width="10" stroke-linecap="round"/>
+  <path d="M200 360 L260 210" stroke="#2f5233" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="152" cy="195" r="38" fill="#f27a24"/>
+  <circle cx="152" cy="195" r="14" fill="#f4b41a"/>
+  <circle cx="206" cy="142" r="46" fill="#f4b41a"/>
+  <circle cx="206" cy="142" r="16" fill="#111111"/>
+  <circle cx="264" cy="198" r="34" fill="#d94f30"/>
+  <circle cx="264" cy="198" r="12" fill="#fcfaf4"/>
+  <!-- Wrap paper -->
+  <polygon points="122,250 282,250 238,390 166,390" fill="#d8b98a"/>
+</svg>
